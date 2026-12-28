@@ -5,6 +5,8 @@
 **A 4-in-1 controller toolbox for Le Mans Ultimate: steering correction, trigger haptics, roof camera, and trigger deadzone removal.**
 Free to use, with a Chinese and English interface. Single-file launcher, on-demand modules, and per-module automatic updates.
 
+> **Car class note:** Currently only Hyper and GT3 cars are individually tuned and optimized through 50+ hours of real-car testing; actual experience on other car classes is not guaranteed.
+
 **[Download for Windows x64 (latest)](https://github.com/chokoreto365/LMU-Gamepad-Toolbox/releases/latest/download/LMU-Toolbox.exe)** · [All releases](https://github.com/chokoreto365/LMU-Gamepad-Toolbox/releases) · [☕ Support](#support)
 
 <img src="en.png" width="510" alt="LMU Gamepad Toolbox English interface">
