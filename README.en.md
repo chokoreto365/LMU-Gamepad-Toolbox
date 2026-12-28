@@ -12,11 +12,30 @@ Free to use, with a Chinese and English interface. Single-file launcher, on-dema
 ## What's inside
 
 - **Trigger Haptics** *(built in, works offline)*: Real-time trigger cues for braking slip / lock-up risk and throttle wheelspin. Separate brake and throttle strength, Smooth Wave or Hold Peak, swapped left/right triggers, and a customizable global stop hotkey.
-- **Steering Correction** *(downloads on first open)*: Stick steering curve and response tuning plus steering assistance, forwarded to LMU as a virtual controller via ViGEmBus. Your settings are preserved across module updates.
+- **Steering Correction** *(downloads on first open)*: Records the current straight-ahead steering center and continuously corrects the gamepad steering input after a collision knocks the steering center off, helping the car return to stable straight-line driving. Corrected input is forwarded to LMU as a virtual controller via ViGEmBus. Your settings are preserved across module updates.
 - **Roof Camera** *(downloads on first open)*: One-click roof-camera installation per car, automatic car detection (built-in common 35-car list), and in-tool camera adjustment applied by reloading the session. Keeps mirrors and guides — no manual file renaming or MAS repacking.
 - **Trigger Deadzone** *(built in, works offline)*: Removes the front deadzone on throttle and brake triggers, with check, one-click undo/restore, and monitoring.
 
 Modules are installed under `%LOCALAPPDATA%\LMUToolbox\modules\` (pure ASCII path), keeping your game folder clean.
+
+## Steering Correction — what it does
+
+During online races with a gamepad, a collision can shift the steering center so the car no longer drives straight. This tool records the current straight-ahead direction and continuously corrects the gamepad steering input, helping the car return to stable straight-line driving.
+
+- The **Tool Purpose** button at the top-right of the Steering page in the app shows this explanation at any time (Chinese and English interfaces supported).
+- [ViGEmBus](https://github.com/nefarius/ViGEmBus/releases) virtual controller driver is required (the app provides a link to install it).
+- When using steering forwarding, disable **Steam Input** for LMU (Steam → right-click LMU → Properties → Controller); otherwise the physical controller may take the XInput slot. If the game does not detect the controller after stopping forwarding, unplug and reconnect it once.
+- If you use HidHide filters, whitelist `%LOCALAPPDATA%\LMUToolbox\modules\steering\Steering.exe`.
+
+## First launch notice (SmartScreen)
+
+This is a free, unofficial community utility without a paid code-signing certificate. The first time you run `LMU-Toolbox.exe` downloaded from a browser, Windows may show the blue **"Windows protected your PC"** prompt (Microsoft Defender SmartScreen). It is not a virus warning. To continue:
+
+1. Click **More info**, then **Run anyway**.
+2. Or right-click `LMU-Toolbox.exe` → **Properties** → tick **Unblock** at the bottom → click OK and run again.
+3. Or run `Unblock-File -LiteralPath "C:\path\to\LMU-Toolbox.exe"` in PowerShell, then launch the app.
+
+Removing the prompt completely requires a trusted code-signing certificate. The current free build is unsigned; please download only from this repository's Releases page.
 
 ## Quick start
 
