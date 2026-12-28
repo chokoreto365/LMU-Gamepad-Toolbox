@@ -12,7 +12,7 @@ Free to use, with a Chinese and English interface. Single-file launcher, on-dema
 ## What's inside
 
 - **Trigger Haptics** *(built in, works offline)*: Real-time trigger cues for braking slip / lock-up risk and throttle wheelspin. Separate brake and throttle strength, Smooth Wave or Hold Peak, swapped left/right triggers, and a customizable global stop hotkey.
-- **Steering Correction** *(downloads on first open)*: Records the current straight-ahead steering center and continuously corrects the gamepad steering input after a collision knocks the steering center off, helping the car return to stable straight-line driving. Corrected input is forwarded to LMU as a virtual controller via ViGEmBus. Your settings are preserved across module updates.
+- **Steering Correction** *(downloads on first open)*: During online races with a gamepad, a collision can shift the steering center so the car no longer drives straight. This tool records the current straight-ahead direction and continuously corrects the gamepad steering input, so the gamepad can keep the car driving straight without moving the analog stick. Corrected input is forwarded to LMU as a virtual controller via ViGEmBus. Your settings are preserved across module updates.
 - **Roof Camera** *(downloads on first open)*: One-click roof-camera installation per car, automatic car detection (built-in common 35-car list), and in-tool camera adjustment applied by reloading the session. Keeps mirrors and guides — no manual file renaming or MAS repacking.
 - **Trigger Deadzone** *(built in, works offline)*: Removes the front deadzone on throttle and brake triggers, with check, one-click undo/restore, and monitoring.
 
