@@ -1,0 +1,19 @@
+# 白名单模式：默认忽略一切，只放行说明文档与图片，杜绝误传源码
+/*
+!/.gitignore
+!/README.md
+!/README.en.md
+!/zh.png
+!/en.png
+!/support/
+!/support/*.png
+!/screenshots/
+!/screenshots/*.png
+*.cs
+*.csproj
+*.sln
+*.py
+*.pyc
+*.ps1
+*.psm1
+*.pdb
