@@ -37,7 +37,7 @@ Each module is checked independently by package SHA256, so unchanged components 
 - **Steering driver**: Steering forwarding requires the [ViGEmBus virtual controller driver](https://github.com/nefarius/ViGEmBus/releases) (installed once). Disable **Steam Input** for LMU in Steam → Properties → Controller to avoid controller-slot conflicts.
 - **HidHide users**: Whitelist the steering worker path if you use HidHide filters: `%LOCALAPPDATA%\LMUToolbox\modules\steering\Steering.exe` (fixed path across updates).
 - **Trigger haptics hardware** (feel varies by hardware, firmware and connection):
-  - **Xbox / GameInput**: Requires trigger-rumble hardware and the GameInput runtime.
+  - **Xbox / GameInput**: Requires trigger-rumble hardware; the official GameInput runtime is bundled, so no separate installation is needed.
   - **Standard PS5 DualSense**: USB cable only, using the device's own adaptive-trigger effects.
   - **Flydigi Vader 5 Pro and similar Flydigi pads**: Fixed peak output (USB or 2.4 GHz, one at a time).
   - Turning off the game's built-in controller vibration is recommended to avoid overlap; ABS and TC can stay on. Haptic cues are risk indicators, not exact grip measurements.
