@@ -5,6 +5,8 @@
 **为 Le Mans Ultimate 手柄玩家做的一套四合一工具箱：转向修正、扳机震动、车顶视角、扳机无死区。**
 免费使用，内置中文 / 英文界面；单文件主程序双击即可运行，转向与车顶组件按需下载、按模块自动更新。
 
+> **车型适配说明：** 目前仅单独适配Hyper与gt3车型，并通过实车测试50+小时优化，其他车型暂不保证实际体验。
+
 **[下载 Windows x64 主程序（永远是最新版）](https://github.com/chokoreto365/LMU-Gamepad-Toolbox/releases/latest/download/LMU-Toolbox.exe)** · [所有版本](https://github.com/chokoreto365/LMU-Gamepad-Toolbox/releases) · [☕ 支持作者](#支持作者)
 
 <img src="zh.png" width="510" alt="LMU 手柄工具箱中文界面">
