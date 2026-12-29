@@ -7,6 +7,8 @@
 
 > **车型适配说明：** 目前仅单独适配Hyper与gt3车型，并通过实车测试50+小时优化，其他车型暂不保证实际体验。
 
+> **V2.0.12 重要修复：已修复扳机轻震丢失问题。** 此前在游戏中可能出现只有重震、没有轻震的情况。
+
 **[下载 Windows x64 主程序（永远是最新版）](https://github.com/chokoreto365/LMU-Gamepad-Toolbox/releases/latest/download/LMU-Toolbox.exe)** · [所有版本](https://github.com/chokoreto365/LMU-Gamepad-Toolbox/releases) · [☕ 支持作者](#支持作者)
 
 <img src="screenshots/v2.0.12/zh.png" width="100%" alt="LMU 手柄工具箱中文界面">

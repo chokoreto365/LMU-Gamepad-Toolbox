@@ -7,6 +7,8 @@ Free to use, with a Chinese and English interface. Single-file launcher, on-dema
 
 > **Car class note:** Currently only Hyper and GT3 cars are individually tuned and optimized through 50+ hours of real-car testing; actual experience on other car classes is not guaranteed.
 
+> **V2.0.12 fixes missing light trigger vibrations.** Previously, strong vibrations could still be felt in game while light vibrations disappeared.
+
 **[Download for Windows x64 (latest)](https://github.com/chokoreto365/LMU-Gamepad-Toolbox/releases/latest/download/LMU-Toolbox.exe)** · [All releases](https://github.com/chokoreto365/LMU-Gamepad-Toolbox/releases) · [☕ Support](#support)
 
 <img src="screenshots/v2.0.12/en.png" width="100%" alt="LMU Gamepad Toolbox English interface">
