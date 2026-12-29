@@ -9,7 +9,7 @@ Free to use, with a Chinese and English interface. Single-file launcher, on-dema
 
 **[Download for Windows x64 (latest)](https://github.com/chokoreto365/LMU-Gamepad-Toolbox/releases/latest/download/LMU-Toolbox.exe)** · [All releases](https://github.com/chokoreto365/LMU-Gamepad-Toolbox/releases) · [☕ Support](#support)
 
-<img src="en.png" width="510" alt="LMU Gamepad Toolbox English interface">
+<img src="screenshots/v2.0.12/en.png" width="100%" alt="LMU Gamepad Toolbox English interface">
 
 ## What's inside
 

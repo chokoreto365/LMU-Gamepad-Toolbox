@@ -9,7 +9,7 @@
 
 **[下载 Windows x64 主程序（永远是最新版）](https://github.com/chokoreto365/LMU-Gamepad-Toolbox/releases/latest/download/LMU-Toolbox.exe)** · [所有版本](https://github.com/chokoreto365/LMU-Gamepad-Toolbox/releases) · [☕ 支持作者](#支持作者)
 
-<img src="zh.png" width="510" alt="LMU 手柄工具箱中文界面">
+<img src="screenshots/v2.0.12/zh.png" width="100%" alt="LMU 手柄工具箱中文界面">
 
 ## 四个工具
 
@@ -26,7 +26,7 @@
 
 在使用手柄进行线上比赛时，车辆发生碰撞后可能会导致方向盘中心发生偏移，使车辆在直线上无法保持直行。这个工具可以记录当前的直行方向，并持续对手柄转向输入进行修正，让车辆恢复稳定的直线行驶状态。
 
-- 软件内「转向修正」页右上角提供 **「工具用途」** 按钮，可随时查看这段说明（中英文界面均已适配）。
+- 软件内「转向修正」页右上角提供 **「工具介绍」** 按钮，可随时查看这段说明（中英文界面均已适配）。
 - 首次使用需按页面提示确认安装 [ViGEmBus](https://github.com/nefarius/ViGEmBus/releases) 虚拟手柄驱动。
 - 使用转向转发时，建议在 Steam 中右键 LMU → 属性 → 控制器，将 **Steam Input** 设为「禁用」，避免实体手柄抢占 XInput 槽位；停止转发后若游戏未识别手柄，重新插拔一次即可。
 - 若配置了 HidHide 白名单/过滤，请放行转向子程序路径：`%LOCALAPPDATA%\LMUToolbox\modules\steering\Steering.exe`。
@@ -61,9 +61,9 @@
 
 | 车顶视角（含作者栏） | 扳机无死区（含作者栏） |
 | :---: | :---: |
-| <img src="screenshots/roof.png" width="320" alt="车顶视角界面"> | <img src="screenshots/deadzone.png" width="320" alt="扳机无死区界面"> |
+| <img src="screenshots/v2.0.12/roof.png" width="460" alt="车顶视角界面"> | <img src="screenshots/v2.0.12/deadzone.png" width="460" alt="扳机无死区界面"> |
 | **转向修正** | **组件与自动更新** |
-| <img src="screenshots/steering.png" width="320" alt="转向修正界面"> | <img src="screenshots/updates.png" width="320" alt="组件更新窗口"> |
+| <img src="screenshots/v2.0.12/steering.png" width="460" alt="转向修正界面"> | <img src="screenshots/v2.0.12/updates.png" width="460" alt="组件更新窗口"> |
 
 ## 兼容性与注意事项
 
